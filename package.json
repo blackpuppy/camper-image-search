@@ -19,6 +19,6 @@
   "dependencies": {
     "express": "^4.20.0",
     "googleapis": "^47.0.0",
-    "mongodb": "^3.5.2"
+    "mongodb": "^7.9.0"
   }
 }
